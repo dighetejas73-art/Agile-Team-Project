@@ -6,6 +6,8 @@ This project is developed as part of an Agile practical assignment to understand
 -Om Thorat
 -Abhijit Thorat
 -Dighe Tejas
+-Snehal shinde
+-Shurshti labdhe
 
 ## Tools Used
 -Github
